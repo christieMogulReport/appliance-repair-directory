@@ -68,7 +68,7 @@ DIST = ROOT / "dist"
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 FRONT_MATTER_RE = re.compile(r"\A---\s*\n(.*?)\n---\s*\n?(.*)\Z", re.DOTALL)
 
-MD = markdown.Markdown(extensions=["sane_lists", "smarty", "fenced_code"])
+MD = markdown.Markdown(extensions=["sane_lists", "smarty", "fenced_code", "tables"])
 
 
 def die(message: str) -> None:
